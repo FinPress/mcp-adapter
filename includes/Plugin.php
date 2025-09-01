@@ -47,6 +47,7 @@ final class Plugin {
 	 * Setup the plugin.
 	 */
 	private function setup(): void {
+		// Initialize the core MCP adapter
 		McpAdapter::instance();
 	}
 
